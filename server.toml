@@ -1,0 +1,10 @@
+# Offline server. Use a private LAN address only on a trusted network.
+bind = "127.0.0.1:19132"
+motd = "RustMc | Creative Studio"
+world = "Pearl"
+max_players = 12
+view_distance = 4
+autosave_seconds = 30
+spawn_protection = 2
+# Empty allows all names. Names are self-reported, not verified accounts.
+allowlist = []

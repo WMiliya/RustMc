@@ -1,0 +1,19 @@
+[package]
+name = "rustmc"
+version = "0.1.0"
+edition = "2024"
+description = "A small plugin-driven creative server for Bedrock protocol 766"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+flate2 = "1"
+rhai = { version = "1.23", features = ["no_module", "no_time", "no_float"] }
+rust-raknet = "1.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+toml = "0.8"
+uuid = "1"
+[profile.release]
+strip = true

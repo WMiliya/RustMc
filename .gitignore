@@ -1,0 +1,5 @@
+/target/
+/worlds/
+/node_modules/
+*.log
+/banned.json*
